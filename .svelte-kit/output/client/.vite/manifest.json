@@ -1,0 +1,158 @@
+{
+  ".svelte-kit/generated/client-optimized/app.js": {
+    "file": "_app/immutable/entry/app.D7SyvTvQ.js",
+    "name": "entry/app",
+    "src": ".svelte-kit/generated/client-optimized/app.js",
+    "isEntry": true,
+    "imports": [
+      "_B73EtCn9.js",
+      "_CEU9JNwN.js",
+      "_BS7RXW1k.js",
+      "_C8qHnBYF.js"
+    ],
+    "dynamicImports": [
+      ".svelte-kit/generated/client-optimized/nodes/0.js",
+      ".svelte-kit/generated/client-optimized/nodes/1.js",
+      ".svelte-kit/generated/client-optimized/nodes/2.js",
+      ".svelte-kit/generated/client-optimized/nodes/3.js",
+      ".svelte-kit/generated/shared/error-template.js"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/0.js": {
+    "file": "_app/immutable/nodes/0.QU7rAG86.js",
+    "name": "nodes/0",
+    "src": ".svelte-kit/generated/client-optimized/nodes/0.js",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_CEU9JNwN.js",
+      "_B73EtCn9.js",
+      "_C8qHnBYF.js",
+      "_CtUM88Nu.js"
+    ],
+    "css": [
+      "_app/immutable/assets/0.B8ENjzcz.css"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/1.js": {
+    "file": "_app/immutable/nodes/1.BJBzvyaw.js",
+    "name": "nodes/1",
+    "src": ".svelte-kit/generated/client-optimized/nodes/1.js",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_CEU9JNwN.js",
+      "_B73EtCn9.js",
+      "_DhnGa61O.js",
+      "_B0XwC4Ot.js"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/2.js": {
+    "file": "_app/immutable/nodes/2.DRiKyuN7.js",
+    "name": "nodes/2",
+    "src": ".svelte-kit/generated/client-optimized/nodes/2.js",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_CEU9JNwN.js",
+      "_B73EtCn9.js",
+      "_CtUM88Nu.js",
+      "_B-GOrdVz.js"
+    ],
+    "css": [
+      "_app/immutable/assets/2.2g2RuXNe.css"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/3.js": {
+    "file": "_app/immutable/nodes/3.Dmm4EA04.js",
+    "name": "nodes/3",
+    "src": ".svelte-kit/generated/client-optimized/nodes/3.js",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_-UyI9lYi.js",
+      "_B0XwC4Ot.js",
+      "_CtUM88Nu.js",
+      "_CEU9JNwN.js",
+      "_B73EtCn9.js",
+      "_B-GOrdVz.js"
+    ],
+    "css": [
+      "_app/immutable/assets/3.CduBGqcP.css"
+    ]
+  },
+  ".svelte-kit/generated/shared/error-template.js": {
+    "file": "_app/immutable/chunks/wbPk3Yxo.js",
+    "name": "error-template",
+    "src": ".svelte-kit/generated/shared/error-template.js",
+    "isDynamicEntry": true
+  },
+  "_-UyI9lYi.js": {
+    "file": "_app/immutable/chunks/-UyI9lYi.js",
+    "name": "index"
+  },
+  "_B-GOrdVz.js": {
+    "file": "_app/immutable/chunks/B-GOrdVz.js",
+    "name": "svelte-head",
+    "imports": [
+      "_B73EtCn9.js"
+    ]
+  },
+  "_B0XwC4Ot.js": {
+    "file": "_app/immutable/chunks/B0XwC4Ot.js",
+    "name": "utils"
+  },
+  "_B73EtCn9.js": {
+    "file": "_app/immutable/chunks/B73EtCn9.js",
+    "name": "effects"
+  },
+  "_BS7RXW1k.js": {
+    "file": "_app/immutable/chunks/BS7RXW1k.js",
+    "name": "index-client",
+    "imports": [
+      "_B73EtCn9.js"
+    ]
+  },
+  "_C8qHnBYF.js": {
+    "file": "_app/immutable/chunks/C8qHnBYF.js",
+    "name": "if",
+    "imports": [
+      "_B73EtCn9.js"
+    ]
+  },
+  "_CEU9JNwN.js": {
+    "file": "_app/immutable/chunks/CEU9JNwN.js",
+    "name": "disclose-version",
+    "imports": [
+      "_B73EtCn9.js"
+    ]
+  },
+  "_CtUM88Nu.js": {
+    "file": "_app/immutable/chunks/CtUM88Nu.js",
+    "name": "portfolio",
+    "imports": [
+      "_B73EtCn9.js"
+    ]
+  },
+  "_DhnGa61O.js": {
+    "file": "_app/immutable/chunks/DhnGa61O.js",
+    "name": "state.svelte",
+    "imports": [
+      "_BS7RXW1k.js",
+      "_B73EtCn9.js",
+      "_B0XwC4Ot.js"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/client/entry.js": {
+    "file": "_app/immutable/entry/start.B8xZmrZ1.js",
+    "name": "entry/start",
+    "src": "node_modules/@sveltejs/kit/src/runtime/client/entry.js",
+    "isEntry": true,
+    "imports": [
+      "_B73EtCn9.js",
+      "_DhnGa61O.js",
+      "_-UyI9lYi.js",
+      "_B0XwC4Ot.js"
+    ]
+  }
+}

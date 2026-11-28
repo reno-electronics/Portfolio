@@ -1,0 +1,51 @@
+{
+	"version": 3,
+	"routes": [
+		{
+			"src": "/projects/iot-mushroom-farm-controller",
+			"dest": "/projects/iot-mushroom-farm-controller/"
+		},
+		{
+			"src": "/projects/iot-mushroom-farm-controller/",
+			"status": 308,
+			"headers": {
+				"Location": "/projects/iot-mushroom-farm-controller"
+			}
+		},
+		{
+			"src": "/projects/voltas-battery-management-system",
+			"dest": "/projects/voltas-battery-management-system/"
+		},
+		{
+			"src": "/projects/voltas-battery-management-system/",
+			"status": 308,
+			"headers": {
+				"Location": "/projects/voltas-battery-management-system"
+			}
+		},
+		{
+			"src": "/_app/immutable/.+",
+			"headers": {
+				"cache-control": "public, immutable, max-age=31536000"
+			}
+		},
+		{
+			"handle": "filesystem"
+		},
+		{
+			"src": "/.*",
+			"dest": "/![-]/catchall"
+		}
+	],
+	"overrides": {
+		"index.html": {
+			"path": ""
+		},
+		"projects/iot-mushroom-farm-controller.html": {
+			"path": "projects/iot-mushroom-farm-controller"
+		},
+		"projects/voltas-battery-management-system.html": {
+			"path": "projects/voltas-battery-management-system"
+		}
+	}
+}
