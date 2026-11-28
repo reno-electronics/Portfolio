@@ -5,8 +5,8 @@
 export const siteLinks = {
 	email: 'mithun63841@gmail.com',
 
-	// Clean read-only Google Docs / Drive preview link (make sure sharing is set to "Anyone with the link -> Viewer")
-	resumePdf: 'https://docs.google.com/document/d/12OBFHEIHAwyw6vqtuHfvzZGIkkk7dktX/preview',
+	// Served from d:\Portfolio\static\mithun.s_resume.pdf
+	resumePdf: '/mithun.s_resume.pdf',
 
 	social: {
 		github: 'https://github.com/reno-electronics',

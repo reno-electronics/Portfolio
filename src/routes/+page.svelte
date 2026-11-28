@@ -47,7 +47,7 @@
 		<div class="hero-actions">
 			<a href="#projects" class="btn btn-primary">View Projects</a>
 			<a
-				href="https://docs.google.com/document/d/12OBFHEIHAwyw6vqtuHfvzZGIkkk7dktX/preview"
+				href={profile.links.resumePdf}
 				class="btn btn-secondary"
 				target="_blank"
 				rel="noopener noreferrer"
@@ -64,7 +64,7 @@
 			<a href={profile.links.coddy} target="_blank" rel="noreferrer">Coddy ↗</a>
 			<span class="sep" aria-hidden="true">/</span>
 			<a
-				href="https://docs.google.com/document/d/12OBFHEIHAwyw6vqtuHfvzZGIkkk7dktX/preview"
+				href={profile.links.resumePdf}
 				target="_blank"
 				rel="noopener noreferrer">Resume ↗</a
 			>
@@ -232,7 +232,7 @@
 				</button>
 				<a href={`mailto:${profile.email}`} class="btn btn-secondary">Send Email ↗</a>
 				<a
-					href="https://docs.google.com/document/d/12OBFHEIHAwyw6vqtuHfvzZGIkkk7dktX/preview"
+					href={profile.links.resumePdf}
 					class="btn btn-secondary"
 					target="_blank"
 					rel="noopener noreferrer"
@@ -246,7 +246,7 @@
 				<a href={profile.links.github} target="_blank" rel="noreferrer">GitHub ↗</a>
 				<a href={profile.links.coddy} target="_blank" rel="noreferrer">Coddy ↗</a>
 				<a
-					href="https://docs.google.com/document/d/12OBFHEIHAwyw6vqtuHfvzZGIkkk7dktX/preview"
+					href={profile.links.resumePdf}
 					target="_blank"
 					rel="noopener noreferrer">Resume ↗</a
 				>

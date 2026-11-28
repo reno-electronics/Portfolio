@@ -17,7 +17,7 @@ function Navbar($$renderer, $$props) {
       let item = each_array[$$index];
       $$renderer2.push(`<a${attr("href", item.href)} class="nav-link svelte-rfuq4y">${escape_html(item.label)}</a>`);
     }
-    $$renderer2.push(`<!--]--> <a${attr("href", profile.links.resumePdf)} class="nav-resume mono svelte-rfuq4y" target="_blank" rel="noreferrer">Resume ↗</a></nav> <button type="button" class="menu-toggle svelte-rfuq4y"${attr("aria-label", "Open navigation menu")}${attr("aria-expanded", menuOpen)}><span class="mono">${escape_html("[≡]")}</span></button></div> `);
+    $$renderer2.push(`<!--]--> <a${attr("href", profile.links.resumePdf)} class="nav-resume mono svelte-rfuq4y" target="_blank" rel="noopener noreferrer">Resume ↗</a></nav> <button type="button" class="menu-toggle svelte-rfuq4y"${attr("aria-label", "Open navigation menu")}${attr("aria-expanded", menuOpen)}><span class="mono">${escape_html("[≡]")}</span></button></div> `);
     {
       $$renderer2.push("<!--[-1-->");
     }
