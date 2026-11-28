@@ -1,6 +1,4 @@
 <script lang="ts">
-	import { profile } from '$lib/data/portfolio';
-
 	let menuOpen = $state(false);
 
 	const navItems = [
@@ -27,7 +25,12 @@
 			{#each navItems as item}
 				<a href={item.href} class="nav-link">{item.label}</a>
 			{/each}
-			<a href={profile.links.resumePdf} class="nav-resume mono" target="_blank" rel="noreferrer">
+			<a
+				href="https://docs.google.com/document/d/12OBFHEIHAwyw6vqtuHfvzZGIkkk7dktX/preview"
+				class="nav-resume mono"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
 				Resume ↗
 			</a>
 		</nav>
@@ -50,10 +53,10 @@
 					<a href={item.href} class="mobile-link" onclick={closeMenu}>{item.label}</a>
 				{/each}
 				<a
-					href={profile.links.resumePdf}
+					href="https://docs.google.com/document/d/12OBFHEIHAwyw6vqtuHfvzZGIkkk7dktX/preview"
 					class="mobile-link mono"
 					target="_blank"
-					rel="noreferrer"
+					rel="noopener noreferrer"
 					onclick={closeMenu}
 				>
 					Resume ↗
