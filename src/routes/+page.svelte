@@ -46,14 +46,7 @@
 
 		<div class="hero-actions">
 			<a href="#projects" class="btn btn-primary">View Projects</a>
-			<a
-				href={profile.links.resumePdf}
-				class="btn btn-secondary"
-				target="_blank"
-				rel="noopener noreferrer"
-			>
-				View Resume ↗
-			</a>
+			<a href="#contact" class="btn btn-secondary">Contact Me</a>
 		</div>
 
 		<div class="hero-links mono">
@@ -62,12 +55,6 @@
 			<a href={profile.links.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
 			<span class="sep" aria-hidden="true">/</span>
 			<a href={profile.links.coddy} target="_blank" rel="noreferrer">Coddy ↗</a>
-			<span class="sep" aria-hidden="true">/</span>
-			<a
-				href={profile.links.resumePdf}
-				target="_blank"
-				rel="noopener noreferrer">Resume ↗</a
-			>
 			<span class="sep" aria-hidden="true">/</span>
 			<a href={`mailto:${profile.email}`}>{profile.email}</a>
 		</div>
@@ -231,25 +218,12 @@
 					{copied ? 'Email Copied ✓' : `Copy ${profile.email}`}
 				</button>
 				<a href={`mailto:${profile.email}`} class="btn btn-secondary">Send Email ↗</a>
-				<a
-					href={profile.links.resumePdf}
-					class="btn btn-secondary"
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					View Resume ↗
-				</a>
 			</div>
 
 			<div class="contact-socials mono">
 				<a href={profile.links.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
 				<a href={profile.links.github} target="_blank" rel="noreferrer">GitHub ↗</a>
 				<a href={profile.links.coddy} target="_blank" rel="noreferrer">Coddy ↗</a>
-				<a
-					href={profile.links.resumePdf}
-					target="_blank"
-					rel="noopener noreferrer">Resume ↗</a
-				>
 			</div>
 		</div>
 	</div>

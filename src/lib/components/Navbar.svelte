@@ -1,6 +1,4 @@
 <script lang="ts">
-	import { profile } from '$lib/data/portfolio';
-
 	let menuOpen = $state(false);
 
 	const navItems = [
@@ -27,14 +25,6 @@
 			{#each navItems as item}
 				<a href={item.href} class="nav-link">{item.label}</a>
 			{/each}
-			<a
-				href={profile.links.resumePdf}
-				class="nav-resume mono"
-				target="_blank"
-				rel="noopener noreferrer"
-			>
-				Resume ↗
-			</a>
 		</nav>
 
 		<button
@@ -54,15 +44,6 @@
 				{#each navItems as item}
 					<a href={item.href} class="mobile-link" onclick={closeMenu}>{item.label}</a>
 				{/each}
-				<a
-					href={profile.links.resumePdf}
-					class="mobile-link mono"
-					target="_blank"
-					rel="noopener noreferrer"
-					onclick={closeMenu}
-				>
-					Resume ↗
-				</a>
 			</div>
 		</nav>
 	{/if}
@@ -118,23 +99,6 @@
 
 	.nav-link:hover {
 		color: var(--text-primary);
-	}
-
-	.nav-resume {
-		font-size: 0.8rem;
-		color: var(--accent-cyan);
-		padding: 0.35rem 0.75rem;
-		border: 1px solid var(--border-accent);
-		border-radius: var(--radius-sm);
-		background: var(--accent-cyan-dim);
-		transition:
-			background-color var(--transition-fast),
-			border-color var(--transition-fast);
-	}
-
-	.nav-resume:hover {
-		background: rgba(34, 211, 238, 0.18);
-		border-color: var(--accent-cyan);
 	}
 
 	.menu-toggle {

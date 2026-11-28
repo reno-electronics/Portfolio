@@ -7,15 +7,7 @@ const config = {
 	kit: {
 		adapter: adapter({
 			runtime: 'nodejs22.x'
-		}),
-		prerender: {
-			handleHttpError: ({ path, message }) => {
-				if (path === '/mithun.s_resume.pdf') {
-					return;
-				}
-				throw new Error(message);
-			}
-		}
+		})
 	}
 };
 
