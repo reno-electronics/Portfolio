@@ -61,7 +61,8 @@ export const profile = {
 	links: {
 		github: siteLinks.social.github,
 		linkedin: siteLinks.social.linkedin,
-		coddy: siteLinks.social.coddy
+		coddy: siteLinks.social.coddy,
+		resumePdf: siteLinks.resumePdf
 	}
 };
 

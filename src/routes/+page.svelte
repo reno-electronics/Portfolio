@@ -46,7 +46,9 @@
 
 		<div class="hero-actions">
 			<a href="#projects" class="btn btn-primary">View Projects</a>
-			<a href="#contact" class="btn btn-secondary">Contact Me</a>
+			<a href={profile.links.resumePdf} class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+				View Resume ↗
+			</a>
 		</div>
 
 		<div class="hero-links mono">
@@ -218,6 +220,9 @@
 					{copied ? 'Email Copied ✓' : `Copy ${profile.email}`}
 				</button>
 				<a href={`mailto:${profile.email}`} class="btn btn-secondary">Send Email ↗</a>
+				<a href={profile.links.resumePdf} class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+					Resume PDF ↗
+				</a>
 			</div>
 
 			<div class="contact-socials mono">
